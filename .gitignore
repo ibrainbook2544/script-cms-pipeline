@@ -1,0 +1,14 @@
+__pycache__/
+.env
+
+.claude/
+.codex/
+.claudian/
+
+# Idempotency cache: source_id -> wp_post_id + md5
+.publish_cache.json
+.publish_cache.json.tmp
+
+# test
+test/
+

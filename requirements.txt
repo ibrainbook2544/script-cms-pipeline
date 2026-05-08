@@ -1,0 +1,6 @@
+pydantic>=2
+pyyaml
+requests
+python-dotenv
+claude-agent-sdk
+python-slugify

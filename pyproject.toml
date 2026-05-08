@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+# Add project root to sys.path so `from pipeline.X import Y` works in tests
+# without packaging the project as installable.
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "--strict-markers -ra"
